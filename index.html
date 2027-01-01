@@ -1,23 +1,812 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="H6FXp2NvToCYmSpUoMwdX6s8rRWYj4EebZa6ORyIewg" />
+  <title>2027 렌트 리스 차이 비교: 세제·DSR·위약금·시뮬레이션</title>
+  <meta name="description" content="2027년 개정 세법(전기차 1,000만·일반 700만 한도), DSR·보험경력·연두색 번호판·중도해지 위약금까지 렌트 리스 차이를 공적 기준과 3종 시뮬레이션으로 비교합니다.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="author" content="렌트 리스 차이 에디터">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="렌트 리스 차이 인사이트">
+  <meta property="og:title" content="2027 렌트 리스 차이 비교: 세제·DSR·위약금·시뮬레이션">
+  <meta property="og:description" content="2027년 개정 세법(전기차 1,000만·일반 700만 한도), DSR·보험경력·연두색 번호판·중도해지 위약금까지 렌트 리스 차이를 공적 기준과 3종 시뮬레이션으로 비교합니다.">
+  <meta property="article:published_time" content="2027-01-01T09:00:00+09:00">
+  <meta property="article:modified_time" content="2027-01-01T09:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2027 렌트 리스 차이 비교: 세제·DSR·위약금·시뮬레이션">
+  <meta name="twitter:description" content="2027년 개정 세법(전기차 1,000만·일반 700만 한도), DSR·보험경력·연두색 번호판·중도해지 위약금까지 렌트 리스 차이를 공적 기준과 3종 시뮬레이션으로 비교합니다.">
+
+  <!-- ▼ 배포 전 URL 수정은 이 한 블록(canonical, og:url, WebSite/WebPage 연결)만 변경하세요 ▼ -->
+  <link rel="canonical" href="https://ainreportp.leasedirectai.com/">
+  <meta property="og:url" content="https://ainreportp.leasedirectai.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ainreportp.leasedirectai.com/#website",
+        "url": "https://ainreportp.leasedirectai.com/",
+        "name": "렌트 리스 차이 인사이트"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "url": "https://ainreportp.leasedirectai.com/",
+        "isPartOf": { "@id": "https://ainreportp.leasedirectai.com/#website" }
+      }
+    ]
+  }
+  </script>
+  <!-- ▲ 여기까지만 수정하면 HTML 본문·하단 JSON-LD는 수정 불필요 ▲ -->
+
+  <style>
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#0f4c81;--accent-soft:#eff6ff;--warn:#9a3412;--warn-bg:#fff7ed;--ok:#166534;--ok-bg:#f0fdf4}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif;line-height:1.72;font-size:16px;-webkit-text-size-adjust:100%}
+    .wrap{max-width:960px;margin:0 auto;padding:24px 16px 56px}
+    .doc-header,.section-card,.methodology,.toc,.doc-footer{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:20px}
+    .doc-header{border-top:4px solid var(--accent)}
+    .eyebrow{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+    h1{font-size:clamp(24px,3.6vw,32px);line-height:1.3;margin:0 0 14px;letter-spacing:-0.02em}
+    h2{font-size:clamp(20px,2.8vw,24px);line-height:1.35;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--line);color:var(--accent)}
+    h3{font-size:18px;line-height:1.4;margin:24px 0 10px;color:#1e293b}
+    p{margin:0 0 12px}
+    ul,ol{margin:0 0 14px;padding-left:20px}
+    li{margin-bottom:6px}
+    .byline{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--muted);padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:16px}
+    .byline strong{color:var(--ink)}
+    .bluf-box{background:var(--accent-soft);border-left:4px solid var(--accent);padding:16px 18px;border-radius:8px;font-size:15.5px}
+    .bluf-title{display:block;font-size:13px;font-weight:700;color:var(--accent);margin-bottom:6px}
+    .atomic-answer{background:#f1f5f9;border-left:3px solid #334155;padding:12px 15px;border-radius:6px;font-weight:500;margin-bottom:14px}
+    .callout-warn{background:var(--warn-bg);border-left:4px solid var(--warn);padding:12px 15px;border-radius:6px;font-size:14.5px;margin:14px 0}
+    .callout-ok{background:var(--ok-bg);border-left:4px solid var(--ok);padding:12px 15px;border-radius:6px;font-size:14.5px;margin:14px 0}
+    .methodology{background:#fcfcfd}
+    .methodology h2{font-size:18px;margin-bottom:10px}
+    .meta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0}
+    .meta-item{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:14px}
+    .meta-item dt{font-weight:700;color:var(--accent);margin-bottom:4px}
+    .meta-item dd{margin:0;color:var(--muted)}
+    .official-links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+    .official-links a{display:inline-block;font-size:13px;color:var(--accent);background:var(--accent-soft);padding:5px 10px;border-radius:6px;text-decoration:none;border:1px solid #bfdbfe}
+    .official-links a:hover{text-decoration:underline}
+    .toc h2{font-size:17px;margin-bottom:10px;border-bottom:none;padding-bottom:0}
+    .toc ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 18px;margin:0}
+    .toc a{color:var(--ink);text-decoration:none;font-size:14.5px}
+    .toc a:hover{color:var(--accent);text-decoration:underline}
+    .table-wrap{width:100%;overflow-x:auto;margin:14px 0 18px;border:1px solid var(--line);border-radius:8px}
+    table{width:100%;border-collapse:collapse;min-width:600px;font-size:14px;background:var(--card)}
+    caption{text-align:left;font-weight:700;font-size:13.5px;color:var(--muted);padding:10px 12px;background:#f8fafc;border-bottom:1px solid var(--line)}
+    th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    thead th{background:#f1f5f9;color:var(--ink);font-weight:700;white-space:nowrap}
+    tbody th{background:#fafbfd;font-weight:600;color:#1e293b}
+    tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+    .sim-box{border:1px solid #cbd5e1;border-radius:10px;padding:16px 18px;margin:16px 0;background:#fcfdff}
+    .sim-meta{font-size:14px;color:var(--muted);background:#f1f5f9;padding:10px 12px;border-radius:6px;margin-bottom:12px}
+    .faq-item{border-bottom:1px solid var(--line);padding:12px 0}
+    .faq-item:last-child{border-bottom:none;padding-bottom:0}
+    .faq-item h3{margin:0 0 8px;color:var(--accent)}
+    .doc-footer{font-size:13.5px;color:var(--muted)}
+    @media (max-width:640px){.wrap{padding:14px 10px 40px}.doc-header,.section-card,.methodology,.toc,.doc-footer{padding:16px 14px}}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "#webpage",
+        "name": "2027 렌트 리스 차이 비교: 세제·DSR·위약금·시뮬레이션",
+        "description": "2027년 개정 세법(전기차 1,000만·일반 700만 한도), DSR·보험경력·연두색 번호판·중도해지 위약금까지 렌트 리스 차이를 공적 기준과 3종 시뮬레이션으로 비교합니다.",
+        "inLanguage": "ko",
+        "isAccessibleForFree": true,
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".bluf-box", ".atomic-answer"]
+        },
+        "mainEntity": { "@id": "#article" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "#publisher",
+        "name": "렌트 리스 차이 인사이트"
+      },
+      {
+        "@type": "Person",
+        "@id": "#author",
+        "name": "렌트 리스 차이 에디터",
+        "jobTitle": "렌트 리스 차이 약관·세제 데이터 분석 에디터",
+        "description": "여객자동차 운수사업법·여신전문금융업법·업무용 승용차 세제·표준약관 공시 데이터를 교차 검증하여 장기렌터카와 자동차리스·할부의 구조적 차이를 분석합니다.",
+        "knowsAbout": [
+          "렌트 리스 차이",
+          "장기렌터카",
+          "운용리스 및 금융리스",
+          "업무용 승용차 감가상각비 한도",
+          "여신전문금융업법",
+          "자동차대여 표준약관",
+          "자동차리스 표준약관",
+          "DSR 총부채원리금상환비율"
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "#article",
+        "headline": "2027 렌트 리스 차이 완벽 비교: 세법 개정·DSR·보험경력·위약금·실전 시뮬레이션",
+        "description": "2027년 1월 1일 시행 개정 세법과 표준약관을 기준으로 장기렌트카, 운용리스, 금융리스, 할부 구매의 법적 구조·신용 영향·비용처리·해지 위약금 차이를 정밀 비교합니다.",
+        "inLanguage": "ko",
+        "isAccessibleForFree": true,
+        "datePublished": "2027-01-01T09:00:00+09:00",
+        "dateModified": "2027-01-01T09:00:00+09:00",
+        "mainEntityOfPage": { "@id": "#webpage" },
+        "author": { "@id": "#author" },
+        "publisher": { "@id": "#publisher" },
+        "about": [
+          { "@type": "Thing", "name": "렌트 리스 차이" },
+          { "@type": "Thing", "name": "장기렌터카" },
+          { "@type": "Thing", "name": "자동차리스" },
+          { "@type": "Thing", "name": "업무용승용차 세무" }
+        ],
+        "mentions": [
+          { "@type": "Thing", "name": "여객자동차 운수사업법" },
+          { "@type": "Thing", "name": "여신전문금융업법" },
+          { "@type": "Thing", "name": "법인세법 제27조의2" },
+          { "@type": "Thing", "name": "소득세법 제33조의2" },
+          { "@type": "Thing", "name": "자동차대여 표준약관" },
+          { "@type": "Thing", "name": "자동차리스 표준약관" }
+        ],
+        "citation": [
+          "국회법률정보·국가법령정보센터(법인세법 제27조의2, 소득세법 제33조의2, 조세특례제한법 제109조, 지방세특례제한법, 지방세법)",
+          "금융위원회 자동차보험 경력인정기준 개선방안(2024년 6월 시행)",
+          "보건복지부·국민건강보험공단 지역가입자 재산·자동차 건강보험료 개선방안(2024년 2월 시행)",
+          "공정거래위원회 자동차대여 표준약관 및 여신금융협회 자동차리스 표준약관",
+          "국토교통부 자동차 등록번호판 등의 기준에 관한 고시"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "장기렌트카와 자동차리스(운용·금융리스), 할부 구매는 총비용과 조건에서 무엇이 다른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "장기렌트카는 여객자동차 운수사업법상 임대차로 월 렌트료에 자동차세와 보험료가 통합되고 영업용 번호판을 사용합니다. 반면 리스는 여신전문금융업법상 시설대여로 일반 번호판을 달고 자동차보험을 이용자가 별도 가입하며, 할부는 차주 명의로 취득해 감가와 처분 손익을 직접 부담합니다. 총비용은 금리, 잔존가치율, 보험요율, 세제 혜택에 따라 달라지므로 보험료와 세금을 모두 합산한 총납입원금 기준으로 비교해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "장기렌트는 DSR 대출한도와 신용점수, 지역가입자 건강보험료에 영향을 주나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "장기렌트는 금융대출이 아닌 자동차대여 계약이므로 원칙적으로 DSR 총부채원리금상환비율 산정 시 금융부채로 합산되지 않으며, 리스와 할부는 금융부채로 반영되는 것이 일반적입니다. 다만 장기렌트도 대여료를 연체하면 신용평가에 불이익이 발생하며 보증금 마련을 위해 별도 대출을 받으면 해당 대출은 DSR에 포함됩니다. 지역가입자 자동차 건강보험료 부과는 2024년 2월분부터 전면 폐지되어 자가용 구매, 리스, 장기렌트 모두 차량 보유 자체로는 건보료가 오르지 않습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "장기렌트를 타면 자동차보험 경력이 단절되나요, 사고 시 보험료 할증과 면책금은 어떻게 되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2024년 6월 1일 이후 책임이 개시된 1개월 이상 장기렌터카 계약은 본인 임차인 기준 임대차계약서와 임차료 납입증명서를 제출하면 최대 3년까지 자동차보험 가입경력으로 인정됩니다. 다만 이는 최초 가입경력 인정이므로 기존에 보유했던 개인 무사고 할인·할증등급이 자동으로 이어지는 것은 아닙니다. 사고가 발생하면 장기렌트는 약정된 자기부담금(면책금)과 계약 조건에 따른 휴차료 등을 정산하고 개인 보험요율은 직접 할증되지 않는 반면, 리스는 이용자 개인 보험이 즉시 할증됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2027년 법인·개인사업자 장기렌트·리스 비용처리 한도와 부가세 환급 차종은 어떻게 바뀌나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2027년 1월 1일 이후 신규 취득 또는 실제 인도받는 임차 차량부터 업무용 승용차 감가상각비 상당액의 연간 한도가 전기·수소차는 1,000만 원으로 상향되고 내연기관·하이브리드 등 그 밖의 승용차는 700만 원으로 축소됩니다. 2026년 12월 31일 이전 취득·임차분은 종전 연 800만 원, 부동산임대업 주업 소규모 법인은 연 400만 원이 유지됩니다. 부가가치세 매입세액 공제는 일반과세자가 사업용으로 쓰는 1,000cc 이하 경차, 9인승 이상 승합차, 화물차에 한해 가능하며, 장기렌트는 세금계산서로 월별 공제가 가능하지만 일반 운용리스는 면세 계산서이므로 환급이 안 되고 이용자 명의 운용리스를 활용해야 합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "법인 연두색 번호판 8,000만 원 기준과 2027년 하이브리드·전기차 세제 변화는 견적에 어떻게 반영되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "법인이 취득가액 8,000만 원 이상 승용차를 리스하거나 1년 이상 합산해 장기렌트하는 경우 연두색 전용번호판을 의무 부착해야 하며 미부착 시 해당 차량 관련 비용은 전액 손금불산입됩니다. 2027년부터는 하이브리드 개별소비세 감면(최대 70만 원, 교육세·부가세 포함 최대 100만 1,000원)이 종료되고, 전기차는 개별소비세 한도가 300만 원에서 200만 원으로, 취득세 감면 한도가 140만 원에서 90만 원으로 축소되어 차량 취득원가와 월 대여료 산정 기준에 반영됩니다. 감면 적용 여부는 계약일이 아니라 개별소비세는 제조장·보세구역 반출일, 취득세는 취득일 기준으로 판정합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "견적서에서 보증금과 선납금의 차이, 중도해지 위약금과 만기 반납 감가는 어떻게 계산하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "보증금은 만기 시 돌려받는 담보 예치금이고, 선납금은 전체 대여료 일부를 미리 내어 월 납입금을 낮추는 소멸성 선납금입니다. 중도 해지 시 운용리스는 자동차리스 표준약관상 미회수원금에 요율을 곱해 반납 시 중도해지손해배상금, 매입 시 규정손해배상금을 산정하며, 장기렌트는 잔여 대여료에 해지위약금률을 곱하는 구조가 일반적입니다. 만기 반납 시에는 약정 주행거리 초과분에 대한 km당 초과운행부담금과 정상 마모 범위를 넘은 손상 판넬별 감가액이 정산됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "장기렌터카 자동차세·취득세 인상 법안이 통과되면 기존 계약자나 신규 계약자의 월 렌트료도 오르나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "장기렌터카의 취득세율을 4%에서 7%로, 자동차세를 영업용에서 비영업용 세율로 바꾸는 지방세법 개정안은 국회 행정안전위원회 심사 이후 2026년 12월 말 본회의에서 미처리된 상태로 아직 확정 법률이 아닙니다. 논의 과정에서도 대기업·중견기업과 중소 렌터카사의 단계적 유예 및 시행 전 계약분에 대한 경과조치가 함께 검토되고 있습니다. 최종 공포가 이루어질 경우 계약일·등록일 기준 경과조치와 계약서 내 제세공과금 변동 시 대여료 조정 조항에 따라 기존 계약자의 월 렌트료 반영 여부가 갈리므로 계약 전 해당 조항을 반드시 확인해야 합니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="doc-header">
+      <span class="eyebrow">2027년 1월 개정 세법·표준약관 반영 가이드</span>
+      <h1>2027 렌트 리스 차이 완벽 비교: 세법 개정·DSR·보험경력·위약금·시뮬레이션</h1>
+      <div class="byline">
+        <span><strong>발행 주체:</strong> 렌트 리스 차이 인사이트</span>
+        <span><strong>작성자:</strong> 렌트 리스 차이 에디터 (약관·세제 데이터 분석 에디터)</span>
+        <span><strong>적용 대상 연도:</strong> 2027년 시행 기준</span>
+        <span><strong>최초 작성·최종 검증일:</strong> <time datetime="2027-01-01">2027년 1월 1일</time></span>
+      </div>
+      <div class="bluf-box">
+        <span class="bluf-title">핵심 결론 요약 (BLUF)</span>
+        <strong>장기렌트카</strong>는 여객자동차 운수사업법상 임대차로 DSR 금융부채에서 원칙적으로 제외되고 보험·세금이 월 렌트료에 통합되며, <strong>자동차리스</strong>는 여신전문금융업법상 금융상품으로 일반 번호판과 개인 보험요율을 유지하는 대신 금융부채로 반영됩니다. 특히 <strong>2027년 1월 1일 이후 실제 인도받는 업무용 승용차</strong>부터는 감가상각비 상당액 한도가 전기·수소차 연 1,000만 원, 내연·하이브리드 연 700만 원으로 차등 적용되고 친환경차 세제 감면도 축소·종료되므로, 계약 방식과 인도 시점을 함께 계산해 선택해야 합니다.
+      </div>
+    </header>
+
+    <aside class="methodology" aria-label="작성 검증 주체 및 공식 조회 기준">
+      <h2>작성·검증 주체 및 데이터 산출 기준 (Methodology)</h2>
+      <p>본 문서는 <strong>렌트 리스 차이 에디터</strong>가 2027년 1월 1일 기준 대한민국 공포 법률·정부 보도자료·표준약관을 교차 검증해 작성한 정보 가이드입니다. 확정 법률과 국회 계류·추진 중 안건을 엄격히 분리해 표기했습니다.</p>
+      <dl class="meta-grid">
+        <div class="meta-item">
+          <dt>작성자 전문분야</dt>
+          <dd>장기렌터카·운용리스·금융리스 구조, 업무용 승용차 세무, 여신전문금융업법, 자동차대여·자동차리스 표준약관, DSR 부채 산정 기준</dd>
+        </div>
+        <div class="meta-item">
+          <dt>총비용(TCO) 및 기준 지수 산정 공식</dt>
+          <dd>총납입원금 = 선납금 + (월 납입금 합계) + 별도 보험료·자동차세·취득부대비용 + 만기 인수가 - (보증금 환급 + 세무·부가세 절감액). 비교 시뮬레이션은 동일 차량 조건의 기준안 총순지출을 <strong>100.0</strong>으로 둔 상대 지수로 구조 차이를 제시합니다.</dd>
+        </div>
+        <div class="meta-item">
+          <dt>개인·금융사별 세부 요율 조회 방법</dt>
+          <dd>개인의 신용평점·차종별 잔존가치율·프로모션 금리·중도해지 세부 요율은 여신금융협회 상품공시 및 각 금융사·렌터카사 표준약관·견적서를 통해 계약 서명 전 비교·확인할 수 있습니다.</dd>
+        </div>
+      </dl>
+      <p><strong>1차 공적 기관 공식 조회 경로:</strong></p>
+      <ul class="official-links">
+        <li><a href="https://www.law.go.kr" target="_blank" rel="noopener noreferrer">법제처 국가법령정보센터</a></li>
+        <li><a href="https://www.nts.go.kr" target="_blank" rel="noopener noreferrer">국세청(업무용승용차·부가세 안내)</a></li>
+        <li><a href="https://www.fsc.go.kr" target="_blank" rel="noopener noreferrer">금융위원회(자동차보험 경력인정)</a></li>
+        <li><a href="https://fine.fss.or.kr" target="_blank" rel="noopener noreferrer">금융감독원 금융소비자정보포털 파인</a></li>
+        <li><a href="https://www.crefia.or.kr" target="_blank" rel="noopener noreferrer">여신금융협회</a></li>
+        <li><a href="https://gongsi.crefia.or.kr" target="_blank" rel="noopener noreferrer">여신금융협회 공시정보포털</a></li>
+        <li><a href="https://www.ftc.go.kr" target="_blank" rel="noopener noreferrer">공정거래위원회(표준약관)</a></li>
+        <li><a href="https://www.nhis.or.kr" target="_blank" rel="noopener noreferrer">국민건강보험공단(지역가입자 부과기준)</a></li>
+      </ul>
+    </aside>
+
+    <nav class="toc" aria-label="문서 목차" data-nosnippet>
+      <h2>문서 목차</h2>
+      <ol>
+        <li><a href="#sec-1">1. 개념·법적 구조 및 상품 원리 비교</a></li>
+        <li><a href="#sec-2">2. 심사·신용(DSR)·보험경력·번호판 요건</a></li>
+        <li><a href="#sec-3">3. 2027년 세제 개편·비용처리·부가세 환급</a></li>
+        <li><a href="#sec-4">4. 실무 분쟁·위약금·입법 동향·오해 vs 팩트</a></li>
+        <li><a href="#sec-5">5. 조건별 실전 시뮬레이션 3종 및 체크리스트</a></li>
+        <li><a href="#sec-6">6. 자주 묻는 핵심 질문 (FAQ 7선)</a></li>
+      </ol>
     </nav>
+
     <main>
-      <h1>Home page</h1>
+      <article>
+        <section id="sec-1" class="section-card">
+          <h2>1. 개념·법적 구조 및 상품 원리 비교</h2>
+          <p class="atomic-answer">장기렌트카는 여객자동차 운수사업법상 자동차대여 계약으로 렌터카사가 보험과 세금을 통합 관리하고, 자동차리스는 여신전문금융업법상 시설대여 금융상품으로 이용자가 일반 번호판과 개인 보험을 유지합니다. 할부 구매는 차주 명의로 차량을 취득해 소유권과 감가 리스크를 직접 부담하는 구조입니다.</p>
+
+          <h3>1.1 장기렌트카 vs 운용리스 vs 금융리스 vs 할부 구매 구조 차이</h3>
+          <p>네 가지 이용 방식의 차이는 단순한 월 납입금 크기가 아니라 적용 법률, 등록 명의, 부가가치세 과세 방식, 만기 시 잔존가치 처리 방식에서 출발합니다. 특히 운용리스는 만기 반납·인수·재리스를 선택할 수 있어 겉보기에는 장기렌트와 비슷하지만, 금융리스는 사실상 할부 대출과 유사하게 차주가 잔가와 이자를 전액 상환하는 구조에 가깝습니다(근거: 여신전문금융업법, 자동차리스 표준약관).</p>
+          <div class="table-wrap">
+            <table>
+              <caption>표 1. 장기렌트카·운용리스·금융리스·할부 구매의 법적 및 계약 구조 비교 (2027년 기준)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">비교 항목</th>
+                  <th scope="col">장기렌트카</th>
+                  <th scope="col">운용리스</th>
+                  <th scope="col">금융리스</th>
+                  <th scope="col">할부 구매</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">적용 법령 및 성격</th>
+                  <td>여객자동차 운수사업법 (임대차)</td>
+                  <td>여신전문금융업법 (시설대여·임대 성격)</td>
+                  <td>여신전문금융업법 (시설대여·금융 성격)</td>
+                  <td>여신전문금융업법·할부거래법 (할부 대출)</td>
+                </tr>
+                <tr>
+                  <th scope="row">등록 명의 및 번호판</th>
+                  <td>렌터카사 명의 / 영업용 하·허·호</td>
+                  <td>리스사 명의 / 일반 자가용 번호판</td>
+                  <td>리스사 또는 이용자 명의 / 일반 번호판</td>
+                  <td>이용자 본인 명의 / 일반 번호판</td>
+                </tr>
+                <tr>
+                  <th scope="row">자동차보험 및 세금</th>
+                  <td>월 렌트료에 통합 포함</td>
+                  <td>이용자 별도 가입, 자동차세 선택·포함</td>
+                  <td>이용자 별도 가입·납부 원칙</td>
+                  <td>이용자 본인 직접 가입·납부</td>
+                </tr>
+                <tr>
+                  <th scope="row">증빙 및 부가세 성격</th>
+                  <td>과세 세금계산서 발행 (공제 대상 차종 가능)</td>
+                  <td>면세 계산서 발행 (일반 리스 공제 불가)</td>
+                  <td>면세 계산서·금융이자 구조</td>
+                  <td>차량 구입 세금계산서 (공제 대상 차종 일시 환급)</td>
+                </tr>
+                <tr>
+                  <th scope="row">만기 선택지</th>
+                  <td>반납, 인수, 연장 선택</td>
+                  <td>반납, 인수, 재리스 선택</td>
+                  <td>만기 인수 또는 재리스 원칙 (반납 불가 일반)</td>
+                  <td>만기 시 완전 소유 (저당 말소)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>1.2 이용자 유형·목적별 의사결정 분기표</h3>
+          <p class="atomic-answer">렌트와 리스의 유불리는 신용대출 계획, 본인 자동차보험 요율, 사업자 과세 유형, 주행거리, 보유 기간 다섯 가지 조건으로 갈립니다. 월 납입금이 가장 낮아 보이는 방식이 아니라 내 조건에서 발생하는 보험료와 세후 현금흐름을 기준으로 분기해야 손실을 피할 수 있습니다.</p>
+          <div class="table-wrap">
+            <table>
+              <caption>표 2. 이용 목적 및 상황별 추천 방식 의사결정 분기표</caption>
+              <thead>
+                <tr>
+                  <th scope="col">핵심 우선 조건</th>
+                  <th scope="col">유리한 선택지</th>
+                  <th scope="col">핵심 판단 근거</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">주택담보·전세·사업자 대출 예정</th>
+                  <td>장기렌트카</td>
+                  <td>임대차 계약으로 원칙적 DSR 금융부채 미반영 (보증금 대출 제외)</td>
+                </tr>
+                <tr>
+                  <th scope="row">무사고 10년 이상 우수 보험등급 유지</th>
+                  <td>운용리스 또는 할부</td>
+                  <td>개인 자동차보험 할인등급 유지·승계 가능, 영업용 번호판 회피</td>
+                </tr>
+                <tr>
+                  <th scope="row">사회초년생·초기 보험료 고액·사고 부담 회피</th>
+                  <td>장기렌트카</td>
+                  <td>렌트사 보험 통합 적용, 2024년 6월 이후 최대 3년 보험가입경력 인정</td>
+                </tr>
+                <tr>
+                  <th scope="row">일반과세 사업자 경차·9인승 승합·화물차</th>
+                  <td>장기렌트, 현금·할부, 이용자 명의 리스</td>
+                  <td>적격 세금계산서 수취 시 부가세 매입세액 공제 가능 (일반 운용리스 제외)</td>
+                </tr>
+                <tr>
+                  <th scope="row">주행거리 연 3만 km 이상·장기 6년 이상 보유</th>
+                  <td>할부 또는 현금 구매 (단, 장기렌트 무제한 약정 비교)</td>
+                  <td>초과운행부담금 부담 제거 및 초기 취등록세·이자 분산 효과 극대화</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-2" class="section-card">
+          <h2>2. 가입·심사·자격·신용(DSR)·보험·번호판 요건</h2>
+          <p class="atomic-answer">장기렌트는 금융채무로 잡히지 않아 DSR 한도 방어에 유리하고 운전경력 인정까지 가능해졌지만, 법인 8,000만 원 이상 차량은 장기렌트·리스 구분 없이 연두색 번호판과 업무전용자동차보험 요건을 모두 충족해야 비용으로 인정됩니다.</p>
+
+          <h3>2.1 DSR 대출한도 및 개인신용평점 반영 기준</h3>
+          <p class="atomic-answer">총부채원리금상환비율(DSR) 산정 시 자동차 할부와 리스는 여신금융회사 대출 및 기타부채로 합산되어 주택담보대출이나 신용대출 한도를 줄이는 반면, 장기렌트는 임대차 계약이므로 원칙적으로 DSR 부채에 포함되지 않습니다. 다만 렌트료 연체 시 신용불이익이 발생하고 보증금용 신용대출은 DSR에 잡힙니다.</p>
+          <p>구체적으로 은행권 대출 심사에서는 자동차 할부와 리스의 향후 1년간 원리금 상환 예정액을 기존 부채로 반영하며, 상품에 따라 월 청구액에 포함된 자동차세·보험료 분리 여부가 달라질 수 있습니다. 장기렌트는 부채 원금에 잡히지 않지만, 차주가 매달 지출해야 하는 고정비이므로 실제 대출 가능 여력과 가처분소득 심사에서는 월 납입 부담을 함께 점검해야 합니다. 신설 법인이나 소득증빙이 부족한 개인은 보증금 예치나 선납금 조정을 통해 심사 승인을 보완할 수 있으며, 단순 조건 조회는 개인신용점수에 직접 감점 요인으로 작용하지 않습니다.</p>
+
+          <h3>2.2 장기렌터카 운전경력 인정 제도와 사고 시 보험료 할증·면책금 차이</h3>
+          <p class="atomic-answer">금융위원회 개선안에 따라 2024년 6월 1일 이후 책임이 개시된 1개월 이상 장기렌터카 운전기간은 최대 3년까지 자동차보험 가입경력으로 인정됩니다. 단, 개인이 기존에 쌓아둔 무사고 할인·할증등급이 렌트 기간 중 계속 승계되거나 자동 반영되는 것은 아니므로 주의해야 합니다.</p>
+          <ul>
+            <li><strong>가입경력 인정 신청 절차:</strong> 추후 본인 명의 자가용이나 리스 자동차보험에 가입할 때 보험사에 임차인 본인이 기재된 임대차계약서와 임차료 납입증명서(통상 최근 3개월 이내 발급분)를 제출해야 경력이 반영됩니다(근거: 금융위원회·금융감독원 자동차보험 경력인정기준 개선방안, 2024년 6월 1일 시행).</li>
+            <li><strong>단기렌트·카셰어링 제외 및 단절 유의:</strong> 1개월 미만 단기렌트와 카셰어링은 인정 대상에서 제외되며, 장기렌트 임차인 본인이 아닌 동반 가족 운전자는 경력 인정이 제한될 수 있습니다. 또한 기존 자가용 보험 해지 후 3년 초과 경력단절 시 적용되는 재가입 할증 상한 완화 기준과 별개로 장기렌트는 가입경력 연수만 보전합니다.</li>
+            <li><strong>사고 처리 구조 차이:</strong> 장기렌트는 사고 시 계약서에 명시된 자기부담금(면책금)과 약관상 휴차료 등을 정산하면 개인 보험요율 할증이 직접 붙지 않지만, 리스는 이용자 개인 자동차보험으로 처리되므로 사고 건수와 물적 할증 기준 초과 시 다음 갱신 보험료가 즉시 인상됩니다.</li>
+          </ul>
+
+          <h3>2.3 법인 연두색 번호판(8,000만 원 기준) 및 업무전용자동차보험 의무</h3>
+          <p class="atomic-answer">법인이 취득가액 8,000만 원 이상인 업무용 승용차를 리스하거나 1년 이상(동일 차량 합산 기간 포함) 장기렌트하는 경우 연두색 법인 전용번호판을 의무 부착해야 하며, 미부착 시 해당 차량 관련 비용은 전액 손금불산입됩니다. 개인사업자 명의 차량은 연두색 번호판 의무 대상이 아닙니다.</p>
+          <p>업무전용자동차보험(임직원 전용 특약) 역시 세무 비용 인정을 가르는 핵심 요건입니다(근거: 법인세법 시행령 제50조의2 제4항, 소득세법 시행령 제78조의3 제4항). 법인은 사업연도 전체 기간 동안 가입해야 업무사용비율만큼 손금으로 인정받으며, 미가입 시 0원, 일부 기간만 가입하면 가입 일수 비율로 축소 인정됩니다. 단, 30일 이내(연간 합산 30일 초과 제외) 단기 임차는 임직원 운전 한정 임대차 특약으로 대체할 수 있습니다.</p>
+          <p>복식부기의무자인 개인사업자는 업무용 승용차 1대까지는 전용보험에 가입하지 않아도 업무사용비율만큼 필요경비가 인정되지만, 2대 이상 보유·임차 시 1대를 초과하는 차량은 과세기간 내내 업무전용자동차보험에 가입해야 합니다. 특히 2024년~2025년 일반 복식부기의무자에게 한시 허용되었던 미가입 1대 초과분 50% 인정 경과조치는 종료되어, 2026년 발생 비용분부터는 성실신고확인대상자·전문직과 동일하게 미가입 2대째 차량 비용이 <strong>0원</strong>으로 처리됩니다. 운전자 범위에는 임직원과 계약상 업무 운전자, 채용시험 응시자만 포함되며 근로자가 아닌 가족은 제외됩니다.</p>
+        </section>
+
+        <section id="sec-3" class="section-card">
+          <h2>3. 2027년 세제 개편·비용처리·부가세 환급</h2>
+          <p class="atomic-answer">2027년 1월 1일 이후 신규 취득하거나 실제 인도받아 임차를 개시하는 업무용 승용차부터 감가상각비 상당액 연간 한도가 전기·수소차 1,000만 원, 내연기관·하이브리드 700만 원으로 차등화됩니다. 동시에 하이브리드 개별소비세 감면은 종료되고 전기차 국세·지방세 감면 한도도 축소되었습니다.</p>
+
+          <h3>3.1 2027년 업무용 승용차 감가상각비·처분손실 한도와 렌트·리스 산식 차이</h3>
+          <p class="atomic-answer">2026년 12월 22일 공포되어 2027년 1월 1일 시행된 개정 법인세법 제27조의2 및 소득세법 제33조의2에 따라, 업무용 승용차의 연간 감가상각비 및 처분손실 한도가 10년 만에 차종별로 분리되었습니다. 계약일이 아니라 실제 차량 인도일 또는 취득일 기준으로 신·구 규정이 갈립니다.</p>
+          <div class="table-wrap">
+            <table>
+              <caption>표 3. 2026년 vs 2027년 업무용 승용차 감가상각비 한도 및 임차료 산식 비교</caption>
+              <thead>
+                <tr>
+                  <th scope="col">구분 항목</th>
+                  <th scope="col">2026년 12월 31일까지 취득·임차</th>
+                  <th scope="col">2027년 1월 1일 이후 취득·임차</th>
+                  <th scope="col">비고 및 적용 법령</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">전기·수소전기승용차 연간 한도</th>
+                  <td>연 800만 원</td>
+                  <td>연 1,000만 원 (상향)</td>
+                  <td>친환경자동차법 제2조 제3호·제6호 차량</td>
+                </tr>
+                <tr>
+                  <th scope="row">내연기관·하이브리드·기타 승용차</th>
+                  <td>연 800만 원</td>
+                  <td>연 700만 원 (축소)</td>
+                  <td>하이브리드 포함 일반 승용차 전체</td>
+                </tr>
+                <tr>
+                  <th scope="row">특정 소규모 부동산임대 법인</th>
+                  <td>연 400만 원</td>
+                  <td>연 400만 원 (유지)</td>
+                  <td>법인세법상 지배주주 등 요건 법인</td>
+                </tr>
+                <tr>
+                  <th scope="row">장기렌트 감가상각비 상당액</th>
+                  <td>임차료의 70%</td>
+                  <td>임차료의 70%</td>
+                  <td>법인세법 시행규칙 제27조의2·소득세법 시행규칙 제42조</td>
+                </tr>
+                <tr>
+                  <th scope="row">리스 감가상각비 상당액</th>
+                  <td>임차료 - 보험료 - 자동차세 - 수선유지비</td>
+                  <td>임차료 - 보험료 - 자동차세 - 수선유지비</td>
+                  <td>수선유지비 불분명 시 약정 7% 기준</td>
+                </tr>
+                <tr>
+                  <th scope="row">운행기록부 미작성 총비용 한도</th>
+                  <td>연 1,500만 원 (특정 임대법인 500만 원)</td>
+                  <td>연 1,500만 원 (특정 임대법인 500만 원)</td>
+                  <td>대여료·유류비·보험·수선비 합계 기준</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>한도를 초과한 감가상각비 상당액은 영구히 사라지는 것이 아니라 다음 사업연도로 이월되어 이후 연도에 한도 잔여분이 남을 때 순차적으로 비용 처리됩니다. 다만 한도가 연 700만 원으로 줄어든 일반 승용차와 하이브리드는 비용 인정 완료 시점이 1년 이상 뒤로 밀리게 되어 초기 법인세·종합소득세 현금흐름에 차이가 발생합니다. 또한 운행기록부를 작성하지 않아도 연 1,500만 원까지는 전액 업무사용비율로 인정되며, 1,500만 원을 넘으면 1,500만 원 나누기 전체 관련 비용 비율로 산정합니다.</p>
+
+          <h3>3.2 일반과세자 부가가치세 매입세액 공제 조건과 이용자 명의 환급리스</h3>
+          <p class="atomic-answer">부가가치세법상 영업용 이외의 비영업용 소형승용차는 부가세 매입세액 공제가 불가능하며, 일반과세자가 사업용으로 사용하는 배기량 1,000cc 이하 경차, 9인승 이상 승합차, 화물차만 공제 대상이 됩니다. 일반 운용리스는 금융용역 면세 대상이라 환급이 불가합니다.</p>
+          <p>부가세 환급 차종을 도입할 때 장기렌트는 렌터카 회사가 과세 세금계산서를 발행하므로 매월 납부하는 월 렌트료에 포함된 부가세를 분기별로 공제받을 수 있습니다. 반면 일반 운용리스는 계산서가 발행되어 매입세액 공제가 안 되므로, 리스로 부가세 공제를 받으려면 차량 판매사가 사업자에게 직접 세금계산서를 발급하고 리스사는 원리금에 대한 계산서를 발행하는 <strong>이용자 명의 운용리스</strong>를 선택해야 합니다. 이때 이용자 명의 리스 차량을 사업자 장부에 고정자산으로 중복 등록해 감가상각하지 않도록 회계 처리를 구분해야 하며, 일시 환급받은 자본재는 향후 5년 내 폐업·면세전용·중도 매각 시 부가세 사후 정산 의무가 발생할 수 있음을 유의해야 합니다.</p>
+
+          <h3>3.3 2027년 친환경차 세제 개편 및 보조금 기준이 견적에 미치는 영향</h3>
+          <p class="atomic-answer">2027년부터 하이브리드차 개별소비세 감면(최대 70만 원, 교육세·부가세 포함 최대 100만 1,000원)이 전면 종료되었고, 전기차 개별소비세 감면 한도는 300만 원에서 200만 원으로, 취득세 감면 한도는 지방세특례제한법 개정에 따라 140만 원에서 90만 원으로 축소되었습니다(근거: 조세특례제한법·지방세특례제한법 개정, 국회예산정책처 보고).</p>
+          <div class="table-wrap">
+            <table>
+              <caption>표 4. 2026년 vs 2027년 친환경차 세제·통행료·보조금 주요 변경 내역</caption>
+              <thead>
+                <tr>
+                  <th scope="col">지원 항목</th>
+                  <th scope="col">2026년 기준</th>
+                  <th scope="col">2027년 기준</th>
+                  <th scope="col">적용 판정 기준 및 진행 상태</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">하이브리드 개별소비세 감면</th>
+                  <td>개소세 최대 70만 원 (총 100만 1,000원)</td>
+                  <td>감면 종료 (0원)</td>
+                  <td>제조장·보세구역 반출일 기준 (2026.12.31. 일몰)</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기차 개별소비세 감면</th>
+                  <td>개소세 최대 300만 원 (국세 총 429만 원)</td>
+                  <td>개소세 최대 200만 원 (국세 총 286만 원)</td>
+                  <td>2028년 100만 원 추가 축소 후 2029년 폐지 (확정)</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기차 취득세 감면</th>
+                  <td>최대 140만 원</td>
+                  <td>최대 90만 원 (2028~2029년 70만 원)</td>
+                  <td>취득일 기준, 2029년까지 연장 및 한도 축소 (본회의 통과)</td>
+                </tr>
+                <tr>
+                  <th scope="row">수소전기차 개별소비세 감면</th>
+                  <td>개소세 최대 400만 원 (전체 세제 712만 원)</td>
+                  <td>개소세 최대 300만 원 (전체 세제 569만 원)</td>
+                  <td>반출일 기준, 2028년 개소세 150만 원 단계 축소 (확정)</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기·수소차 고속도로 통행료</th>
+                  <td>30% 감면</td>
+                  <td>20% 감면</td>
+                  <td>유료도로법 시행령, 하이패스 전용 결제 시 적용</td>
+                </tr>
+                <tr>
+                  <th scope="row">전기차 구매보조금 방향</th>
+                  <td>30만 대 규모, 전액 기준 5,300만 원 미만</td>
+                  <td>43만 대 확대, 전액 5,000만 원 미만·상한 8,000만 원 예고</td>
+                  <td>2조 1,403억 원 예산 배정, 세부액은 2027년 보조금 지침 및 지자체 공고 확인 필요</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>친환경차 도시철도채권 매입의무 면제(2026년 기준 전기차·수소차 최대 250만 원, 하이브리드 최대 140만 원)는 2028년 말까지 2년 연장이 입법예고로 추진된 바 있어 최종 공포 조문을 등록 관청에서 확인해야 합니다. 실무에서는 2026년 12월 31일까지 제조장이나 보세구역에서 이미 반출된 재고 하이브리드 차량이라면 2027년 1월에 등록·인도받더라도 종전 개별소비세 감면이 반영된 가격 조건을 누릴 수 있지만, 2027년 1월 이후 반출분은 세금 인상분이 차량 취득원가와 렌트·리스 월 납입금에 곧바로 반영됩니다.</p>
+        </section>
+
+        <section id="sec-4" class="section-card">
+          <h2>4. 실무 분쟁·위약금·입법 동향·오해 vs 팩트</h2>
+          <p class="atomic-answer">계약 분쟁의 대부분은 보증금과 선납금의 혼동, 중도해지 위약금 산식 미확인, 반납 시 초과운행부담금과 외판 감가 정산에서 발생합니다. 또한 장기렌터카 지방세법 개정안은 아직 국회 본회의 미처리 상태이므로 확정 세법과 구분해 계약서 조항을 점검해야 합니다.</p>
+
+          <h3>4.1 보증금 vs 선납금 월 납입금 착시와 만기 정산 차이</h3>
+          <p class="atomic-answer">보증금은 계약 만기 시 돌려받는 담보 예치금이어서 이자 부담을 일부 낮추면서도 원금이 보전되지만, 선납금은 총 대여료의 일부를 먼저 내고 매달 분할 차감하는 소멸성 금액이므로 월 납입금이 싸 보이는 착시를 일으킵니다.</p>
+          <p>견적서를 비교할 때 선납금 30% 조건의 월 납입금과 무보증 조건의 월 납입금을 단순 나란히 놓으면 선납금 조건이 압도적으로 저렴해 보입니다. 그러나 실제 총비용을 검증하려면 반드시 <strong>선납금 + (월 납입금 × 개월 수)</strong>를 합산해야 합니다. 반대로 보증금은 중도 해지 시 위약금을 우선 상계한 뒤 잔액이 반환되며, 보증금을 내기 위해 고금리 신용대출을 끌어다 쓴다면 이자 비용과 DSR 한도 잠식을 함께 따져야 합니다.</p>
+
+          <h3>4.2 중도해지 위약금(반납·매입·승계) 및 만기 반납 감가·초과운행부담금</h3>
+          <p class="atomic-answer">운용리스는 자동차리스 표준약관상 미회수원금에 요율을 곱해 반납 시 중도해지손해배상금, 매입 시 규정손해배상금을 부과하고, 장기렌트는 잔여 렌트료에 해지위약금률을 곱하는 것이 일반적입니다. 만기 반납 시에는 정상 마모를 제외한 판넬별 감가와 초과운행부담금이 청구됩니다.</p>
+          <ul>
+            <li><strong>중도 해지 3가지 출구 비교:</strong> 계약 초기에는 미회수원금이나 잔여 렌트료가 커 위약금 요율(리스 반납 통상 30~40%대 상한에서 경과 기간별 체감, 인수 규정손해배상금 운용리스 최대 10~20%대·금융리스 최대 3% 이내)이 무겁게 작용합니다. 반면 제3자 승계는 미회수원금의 일정 비율(통상 1% 내외, 최소·최대 구간 설정) 승계 수수료만 부담하고 해지 위약금을 피할 수 있어 중도 이탈 시 가장 먼저 검토해야 할 대안입니다(근거: 여신금융협회 자동차리스 표준약관 제22조~제24조, 금융사 공시 기준).</li>
+            <li><strong>만기 반납 감가 및 수리비 분쟁 예방:</strong> 공정거래위원회 자동차대여 표준약관은 고객 과실 수리비 청구 시 정비내역서 교부를 의무화하고 보험 자기부담금을 실제 수리비 한도로 제한합니다. 만기 반납 시 통상적인 생활 마모는 청구 대상에서 제외되지만, 판넬 기준 손상·도장 불량은 감가율표에 따라 정산되며 초과운행부담금은 약정 주행거리 초과분에 대해 국산차 기준 km당 100~200원, 수입차 기준 km당 200~300원 선에서 계약서대로 부과됩니다.</li>
+          </ul>
+
+          <h3>4.3 국회 논의 중인 장기렌터카 지방세법 개정 동향과 계약서 점검 4원칙</h3>
+          <p class="atomic-answer">장기렌터카 취득세를 4%에서 7%로, 자동차세를 영업용에서 비영업용 세율로 인상하는 지방세법 개정안은 2026년 12월 21일 국회 행정안전위원회를 통과했으나 12월 29일 본회의에서 표결되지 못한 미처리 상태로 아직 확정된 법률이 아닙니다.</p>
+          <div class="callout-warn">
+            <strong>입법 상태 구분 안내:</strong> 2027년 1월 1일 현재 본 지방세법 개정안은 법제사법위원회 및 본회의 최종 의결과 정부 공포가 완료되지 않은 <strong>추진·논의 단계</strong>입니다. 심사 과정에서도 대기업·중견기업과 중소 렌터카사의 적용 시기 유예(2029년~2031년 등 단계적 인상 논의) 및 시행 전 계약·계약금 납부 증빙분에 대한 경과조치가 함께 논의되고 있으므로, 확정된 법처럼 오인하지 말고 향후 국회 의결·공포 여부를 확인해야 합니다.
+          </div>
+          <p>다만 향후 법안이 의결·시행될 가능성에 대비해 장기렌트 계약 전에는 계약서 내 네 가지 조항을 반드시 확인해야 합니다. 첫째, 자동차세·취득세 등 제세공과금이 월 대여료에 포함되는 범위. 둘째, 법령 개정에 따른 세율 변동 시 월 대여료를 조정할 수 있다는 조항의 존재 여부. 셋째, 조정 시 사전 통지 기간과 해지 선택권 여부. 넷째, 경과조치 기준이 될 수 있는 계약 체결일 및 계약금 지급 증빙 보관 여부입니다.</p>
+
+          <h3>4.4 렌트·리스 흔한 오해 vs 실제 규정 대조표</h3>
+          <p class="atomic-answer">차량을 사거나 리스하면 지역가입자 건강보험료가 오른다거나, 11개월씩 쪼개 계약하면 법인 연두색 번호판을 피할 수 있다는 속설은 현행 법령과 다릅니다. 오해와 실제 규정을 대조하면 불필요한 비용 지출과 세무 추징 리스크를 즉시 차단할 수 있습니다.</p>
+          <div class="table-wrap">
+            <table>
+              <caption>표 5. 렌트·리스 실무에서 자주 틀리는 오해와 실제 규정 대조표</caption>
+              <thead>
+                <tr>
+                  <th scope="col">흔한 오해</th>
+                  <th scope="col">실제 규정 및 공적 팩트</th>
+                  <th scope="col">법적 근거</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">차를 사거나 리스하면 지역가입자 건강보험료가 오른다</th>
+                  <td>2024년 2월분부터 지역가입자 자동차 건강보험료는 전면 폐지되었습니다. 단, 기초연금·복지 수급 등 별도 공적 복지 재산 심사 기준과는 구분됩니다.</td>
+                  <td>국민건강보험법 시행령 개정 (2024.2. 시행, 보건복지부·공단)</td>
+                </tr>
+                <tr>
+                  <th scope="row">장기렌트를 타면 기존 개인 무사고 보험등급이 그대로 유지·승계된다</th>
+                  <td>2024년 6월 이후 최대 3년 보험가입경력은 인정되지만, 개인 자동차보험의 할인·할증등급(11Z~29Z)이 렌트 기간 중 자동 상승·승계되지는 않습니다.</td>
+                  <td>금융위원회 자동차보험 경력인정기준 개선방안 (2024.6. 시행)</td>
+                </tr>
+                <tr>
+                  <th scope="row">11개월 단위로 쪼개 계약하면 법인 연두색 번호판을 피할 수 있다</th>
+                  <td>동일 법인이 동일 차량을 합산 1년 이상 장기렌트하면 단기 계약 쪼개기도 연두색 전용번호판 의무 부착 대상에 포함됩니다.</td>
+                  <td>국토교통부 자동차 등록번호판 기준 고시 안내 (2024.4.)</td>
+                </tr>
+                <tr>
+                  <th scope="row">운행기록부를 쓰지 않으면 업무용 승용차 비용이 0원이 된다</th>
+                  <td>운행기록부 미작성 시에도 차량 1대당 연간 관련 비용 1,500만 원(특정 소규모 임대법인 500만 원)까지는 업무사용비율 100%로 인정됩니다.</td>
+                  <td>법인세법 시행령 제50조의2·소득세법 시행령 제78조의3</td>
+                </tr>
+                <tr>
+                  <th scope="row">선납금 30%를 넣으면 보증금 30%보다 총비용이 크게 줄어든다</th>
+                  <td>선납금은 만기 때 돌려받지 못하는 월 렌트료 분할 선지급이므로 총납입원금은 같거나 이자 절감 폭만큼만 소폭 차이 납니다.</td>
+                  <td>여신금융협회·렌터카 견적 산정 구조</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="sec-5" class="section-card">
+          <h2>5. 조건별 실전 시뮬레이션 3종 및 체크리스트</h2>
+          <p class="atomic-answer">실제 의사결정은 동일한 차량 가격과 기간 조건에서 총순지출 지수, DSR 한도, 2027년 세법상 연간 손금 인정액, 그리고 중도해지·만기 정산 손익분기점을 나란히 놓고 비교할 때 가장 정확합니다.</p>
+
+          <h3>5.1 시뮬레이션 1: 개인 이용자 TCO·DSR 및 보증금 vs 선납금 비교</h3>
+          <div class="sim-box">
+            <div class="sim-meta"><strong>전제 조건:</strong> 차량가액 4,500만 원대 중형 하이브리드 SUV, 계약기간 48개월, 개인 이용자, 동일 약정 주행거리 연 2만 km, 만기 시 차량 처분 또는 반납 기준(할부 구매 총순지출 기준 지수 = 100.0 설정, 2027년 하이브리드 개소세 감면 종료 반영).</div>
+            <div class="table-wrap">
+              <table>
+                <caption>표 6. 시뮬레이션 1 — 개인 이용자 할부·운용리스·장기렌트 TCO 지수 및 DSR 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">비교 항목</th>
+                    <th scope="col">할부 구매 (선수 30%)</th>
+                    <th scope="col">운용리스 (보증금 30%)</th>
+                    <th scope="col">장기렌트 (보증금 30%)</th>
+                    <th scope="col">장기렌트 (선납금 30%)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">초기 자금 만기 회수 여부</th>
+                    <td>차량 잔존시세로 회수</td>
+                    <td>보증금 100% 환급</td>
+                    <td>보증금 100% 환급</td>
+                    <td>소멸 (월 렌트료 차감)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">월 납입금 외 별도 고정비</th>
+                    <td>취등록세·자동차세·개인보험 별도</td>
+                    <td>개인자동차보험 별도 (세금 선택)</td>
+                    <td>없음 (보험·세금 통합)</td>
+                    <td>없음 (월 청구액 가장 낮음)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">DSR 대출한도 반영</th>
+                    <td>연간 원리금 전액 반영</td>
+                    <td>금융부채로 반영 (일반적)</td>
+                    <td>원칙적 미반영 (단, 대출금 조달 시 반영)</td>
+                    <td>원칙적 미반영</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">48개월 세후 총순지출 지수</th>
+                    <td>100.0 (개인 무사고·매각가 우수 시)</td>
+                    <td>102.5 ~ 106.0 (개인 보험요율 따라 변동)</td>
+                    <td>101.5 ~ 105.0 (초보·사고 이력 시 유리)</td>
+                    <td>101.2 ~ 104.8 (보증금 대비 이자 소폭 차감)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>결과 해석:</strong> 무사고 경력이 긴 개인이 차량을 5년 이상 보유하고 중고차로 직접 매각할 계획이라면 할부 또는 현금 구매(지수 100.0)가 총비용 면에서 가장 유리한 경우가 많습니다. 반면 주택담보대출이나 전세대출을 앞두고 DSR 한도를 지켜야 하거나, 보험요율이 높은 20~30대 및 다사고 이력자라면 보험·세금이 통합된 장기렌트카의 실질 지수가 할부·리스를 역전합니다. 또한 장기렌트 보증금 30%와 선납금 30%는 월 납입금 표시 금액만 크게 다를 뿐 만기 정산 후 총순지출 지수 차이는 미미하므로 목돈 회수 필요 여부에 따라 선택해야 합니다.</p>
+          </div>
+
+          <h3>5.2 시뮬레이션 2: 사업자·법인 2027 개정 세법 차종별 비용처리 비교</h3>
+          <div class="sim-box">
+            <div class="sim-meta"><strong>전제 조건:</strong> 일반과세자 법인(또는 복식부기의무 개인사업자), 2027년 1월 1일 이후 신규 인도·임차 개시, 운행기록부 작성 기준 업무사용비율 100%, 연간 임차료 총액 1,800만 원(공급가액 월 150만 원 상당 가정; 리스는 보험료·자동차세·수선유지비 합계 연 300만 원 별도·차감 가정).</div>
+            <div class="table-wrap">
+              <table>
+                <caption>표 7. 시뮬레이션 2 — 2027년 신규 임차 차종별 손금 인정·부가세·번호판 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">비교 항목</th>
+                    <th scope="col">하이브리드 승용 (5인승)</th>
+                    <th scope="col">전기 승용 (보조금·세제 축소 반영)</th>
+                    <th scope="col">9인승 승합차 (장기렌트)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">2027 감가상각비 상당액 연간 한도</th>
+                    <td>연 700만 원 (축소 적용)</td>
+                    <td>연 1,000만 원 (상향 적용)</td>
+                    <td>업무용승용차 한도 제한 제외</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">임차료 중 감가상각비 상당액</th>
+                    <td>장기렌트 1,260만 원 (70%) / 리스 1,500만 원</td>
+                    <td>장기렌트 1,260만 원 (70%) / 리스 1,500만 원</td>
+                    <td>임차료 전액 사업용 경비 인정</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">당해 연도 손금 인정액 및 이월액</th>
+                    <td>감가 700만 원 인정 (560만~800만 원 이월)</td>
+                    <td>감가 1,000만 원 인정 (260만~500만 원 이월)</td>
+                    <td>이월 없이 당해 연도 100% 인정</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">부가가치세 매입세액 공제</th>
+                    <td>불가 (개소세 과세 8인승 이하)</td>
+                    <td>불가 (개소세 과세 8인승 이하)</td>
+                    <td>공제 가능 (월 임차료 부가세 10% 환급)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">법인 연두색 번호판·업무전용보험</th>
+                    <td>8,000만 원 이상 부착 필수·전용보험 필수</td>
+                    <td>8,000만 원 이상 부착 필수·전용보험 필수</td>
+                    <td>개소세 과세 승용 제외 대상 확인 필요 (승합 분류)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>결과 해석:</strong> 2027년 신규 임차부터는 동일 연 임차료 1,800만 원 조건에서도 하이브리드·내연기관 승용차는 연간 700만 원만 당해 연도에 비용 인정되고 나머지 감가상각비 상당액이 차기 연도로 이월되는 반면, 전기차는 연간 1,000만 원까지 즉시 손금 산입되어 매년 300만 원의 비용 인정 속도 차이가 발생합니다. 한편 9인승 승합차를 장기렌트나 이용자 명의 리스로 도입하면 한도 제한과 업무전용보험 의무에서 벗어나고 매월 부가세 10%까지 환급받을 수 있어 세후 실질 지출이 가장 크게 낮아집니다. 차량가액 8,000만 원 이상 법인 승용차는 반드시 연두색 번호판과 임직원 전용보험을 동시에 충족해야 손금 0원 처분을 면할 수 있습니다.</p>
+          </div>
+
+          <h3>5.3 시뮬레이션 3: 중도 해지·승계 및 만기 반납 vs 인수 출구 전략 비교</h3>
+          <div class="sim-box">
+            <div class="sim-meta"><strong>전제 조건:</strong> 48개월 계약 후 24개월 경과 시점(잔여 24개월), 초기 차량가액 대비 미회수원금 약 60% 잔존, 만기 약정 주행거리 8만 km 가정(연 2만 km × 4년).</div>
+            <div class="table-wrap">
+              <table>
+                <caption>표 8. 시뮬레이션 3 — 중도 이탈 4가지 경로 및 만기 정산 손익분기 구조 비교</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">출구 시나리오</th>
+                    <th scope="col">적용 산식 구조</th>
+                    <th scope="col">현금 유출 및 리스크 특성</th>
+                    <th scope="col">유리한 판단 기준</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">장기렌트 중도반납</th>
+                    <td>잔여 렌트료 × 경과별 위약금률</td>
+                    <td>차량 없이 위약금 순손실 확정, 보증금 우선 상계</td>
+                    <td>승계 희망자 부재·즉시 처분 불가피 시</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">운용리스 중도반납</th>
+                    <td>미회수원금 × 중도해지손해배상금률</td>
+                    <td>초기 해지 시 최대 40% 안팎 요율 구간으로 부담 큼</td>
+                    <td>잔여기간 매우 짧거나 면책 사유 시</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">운용리스 중도인수 후 매각</th>
+                    <td>미회수원금 × 규정손해배상금률 + 이전비</td>
+                    <td>중고차 시세가 (미회수원금 + 배상금 + 이전비) 초과 시 이득</td>
+                    <td>중고 시세 방어력 높은 인기 모델일 때</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">제3자 승계 (렌트·리스)</th>
+                    <td>승계 수수료 (통상 미회수원금 1% 내외·상하한 적용)</td>
+                    <td>위약금 없이 계약 승계 가능, 일부 지원금 보전 협상</td>
+                    <td>중도 이탈 시 가장 비용 손실이 적은 1순위</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>결과 해석:</strong> 48개월 계약의 절반인 24개월 시점에 차량을 정리해야 한다면, 중도반납 위약금을 그대로 내는 것보다 제3자 승계로 전환하고 필요 시 1~2개월분 지원금을 제시하는 편이 총손실을 크게 줄입니다. 만약 만기(48개월)까지 유지한 뒤 반납과 인수를 고민한다면, <strong>만기 인수가 + 취등록세·이전비 - 예상 중고차 매각 시세</strong>가 <strong>만기 반납 시 예상 초과운행부담금 + 외판 판넬 감가 정산액</strong>보다 작을 때 인수 후 보유 또는 매각하는 쪽이 손익분기점을 넘겨 유리합니다.</p>
+          </div>
+
+          <h3>5.4 계약 서명 전 최종 6단계 실행 체크리스트</h3>
+          <ol>
+            <li><strong>인도일·반출일 확정 확인:</strong> 2027년 1월 1일 이후 인도분은 전기·수소 1,000만 원, 일반·하이브리드 700만 원 감가 한도가 적용되며, 개소세 감면은 제조장·보세구역 반출일 기준으로 확인합니다.</li>
+            <li><strong>보증금·선납금 분리 계산:</strong> 견적서상 월 납입금이 아닌 총납입원금(선납금 + 월 납입금 총합 + 별도 보험·세금 - 보증금 환급)으로 할부·리스·렌트를 동일 선상에서 비교합니다.</li>
+            <li><strong>대출 계획 및 DSR 점검:</strong> 1년 이내 주택담보·전세·사업자 대출 예정이 있다면 리스·할부 원리금의 DSR 합산 여부를 거래 은행에 사전 확인합니다.</li>
+            <li><strong>법인 번호판·업무전용보험 확인:</strong> 법인은 8,000만 원 이상 차량의 연두색 번호판 부착과 연중 업무전용자동차보험 가입을, 복식부기 개인사업자는 2대째 차량의 전용보험 가입을 누락하지 않습니다.</li>
+            <li><strong>중도해지·초과주행·감가표 열람:</strong> 자동차대여·자동차리스 표준약관상 중도해지손해배상금률, 규정손해배상금률, 승계 수수료, km당 초과운행부담금을 계약 전 교부받아 확인합니다.</li>
+            <li><strong>제세공과금 변동 조항 확인:</strong> 장기렌트 계약 시 세법 개정에 따른 대여료 조정 조항 유무와 계약금 납입 증빙 보관 여부를 점검합니다.</li>
+          </ol>
+        </section>
+
+        <section id="sec-6" class="section-card">
+          <h2>6. 자주 묻는 핵심 질문 (FAQ 7선)</h2>
+
+          <div class="faq-item">
+            <h3>장기렌트카와 자동차리스(운용·금융리스), 할부 구매는 총비용과 조건에서 무엇이 다른가요?</h3>
+            <p class="atomic-answer">장기렌트카는 여객자동차 운수사업법상 임대차로 월 렌트료에 자동차세와 보험료가 통합되고 영업용 번호판을 사용합니다. 반면 리스는 여신전문금융업법상 시설대여로 일반 번호판을 달고 자동차보험을 이용자가 별도 가입하며, 할부는 차주 명의로 취득해 감가와 처분 손익을 직접 부담합니다. 총비용은 금리, 잔존가치율, 보험요율, 세제 혜택에 따라 달라지므로 보험료와 세금을 모두 합산한 총납입원금 기준으로 비교해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>장기렌트는 DSR 대출한도와 신용점수, 지역가입자 건강보험료에 영향을 주나요?</h3>
+            <p class="atomic-answer">장기렌트는 금융대출이 아닌 자동차대여 계약이므로 원칙적으로 DSR 총부채원리금상환비율 산정 시 금융부채로 합산되지 않으며, 리스와 할부는 금융부채로 반영되는 것이 일반적입니다. 다만 장기렌트도 대여료를 연체하면 신용평가에 불이익이 발생하며 보증금 마련을 위해 별도 대출을 받으면 해당 대출은 DSR에 포함됩니다. 지역가입자 자동차 건강보험료 부과는 2024년 2월분부터 전면 폐지되어 자가용 구매, 리스, 장기렌트 모두 차량 보유 자체로는 건보료가 오르지 않습니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>장기렌트를 타면 자동차보험 경력이 단절되나요, 사고 시 보험료 할증과 면책금은 어떻게 되나요?</h3>
+            <p class="atomic-answer">2024년 6월 1일 이후 책임이 개시된 1개월 이상 장기렌터카 계약은 본인 임차인 기준 임대차계약서와 임차료 납입증명서를 제출하면 최대 3년까지 자동차보험 가입경력으로 인정됩니다. 다만 이는 최초 가입경력 인정이므로 기존에 보유했던 개인 무사고 할인·할증등급이 자동으로 이어지는 것은 아닙니다. 사고가 발생하면 장기렌트는 약정된 자기부담금(면책금)과 계약 조건에 따른 휴차료 등을 정산하고 개인 보험요율은 직접 할증되지 않는 반면, 리스는 이용자 개인 보험이 즉시 할증됩니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>2027년 법인·개인사업자 장기렌트·리스 비용처리 한도와 부가세 환급 차종은 어떻게 바뀌나요?</h3>
+            <p class="atomic-answer">2027년 1월 1일 이후 신규 취득 또는 실제 인도받는 임차 차량부터 업무용 승용차 감가상각비 상당액의 연간 한도가 전기·수소차는 1,000만 원으로 상향되고 내연기관·하이브리드 등 그 밖의 승용차는 700만 원으로 축소됩니다. 2026년 12월 31일 이전 취득·임차분은 종전 연 800만 원, 부동산임대업 주업 소규모 법인은 연 400만 원이 유지됩니다. 부가가치세 매입세액 공제는 일반과세자가 사업용으로 쓰는 1,000cc 이하 경차, 9인승 이상 승합차, 화물차에 한해 가능하며, 장기렌트는 세금계산서로 월별 공제가 가능하지만 일반 운용리스는 면세 계산서이므로 환급이 안 되고 이용자 명의 운용리스를 활용해야 합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>법인 연두색 번호판 8,000만 원 기준과 2027년 하이브리드·전기차 세제 변화는 견적에 어떻게 반영되나요?</h3>
+            <p class="atomic-answer">법인이 취득가액 8,000만 원 이상 승용차를 리스하거나 1년 이상 합산해 장기렌트하는 경우 연두색 전용번호판을 의무 부착해야 하며 미부착 시 해당 차량 관련 비용은 전액 손금불산입됩니다. 2027년부터는 하이브리드 개별소비세 감면(최대 70만 원, 교육세·부가세 포함 최대 100만 1,000원)이 종료되고, 전기차는 개별소비세 한도가 300만 원에서 200만 원으로, 취득세 감면 한도가 140만 원에서 90만 원으로 축소되어 차량 취득원가와 월 대여료 산정 기준에 반영됩니다. 감면 적용 여부는 계약일이 아니라 개별소비세는 제조장·보세구역 반출일, 취득세는 취득일 기준으로 판정합니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>견적서에서 보증금과 선납금의 차이, 중도해지 위약금과 만기 반납 감가는 어떻게 계산하나요?</h3>
+            <p class="atomic-answer">보증금은 만기 시 돌려받는 담보 예치금이고, 선납금은 전체 대여료 일부를 미리 내어 월 납입금을 낮추는 소멸성 선납금입니다. 중도 해지 시 운용리스는 자동차리스 표준약관상 미회수원금에 요율을 곱해 반납 시 중도해지손해배상금, 매입 시 규정손해배상금을 산정하며, 장기렌트는 잔여 대여료에 해지위약금률을 곱하는 구조가 일반적입니다. 만기 반납 시에는 약정 주행거리 초과분에 대한 km당 초과운행부담금과 정상 마모 범위를 넘은 손상 판넬별 감가액이 정산됩니다.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>장기렌터카 자동차세·취득세 인상 법안이 통과되면 기존 계약자나 신규 계약자의 월 렌트료도 오르나요?</h3>
+            <p class="atomic-answer">장기렌터카의 취득세율을 4%에서 7%로, 자동차세를 영업용에서 비영업용 세율로 바꾸는 지방세법 개정안은 국회 행정안전위원회 심사 이후 2026년 12월 말 본회의에서 미처리된 상태로 아직 확정 법률이 아닙니다. 논의 과정에서도 대기업·중견기업과 중소 렌터카사의 단계적 유예 및 시행 전 계약분에 대한 경과조치가 함께 검토되고 있습니다. 최종 공포가 이루어질 경우 계약일·등록일 기준 경과조치와 계약서 내 제세공과금 변동 시 대여료 조정 조항에 따라 기존 계약자의 월 렌트료 반영 여부가 갈리므로 계약 전 해당 조항을 반드시 확인해야 합니다.</p>
+          </div>
+        </section>
+      </article>
     </main>
-  </body>
+
+    <footer class="doc-footer" data-nosnippet>
+      <p><strong>발행 주체:</strong> 렌트 리스 차이 인사이트 | <strong>데이터 기준일:</strong> <time datetime="2027-01-01">2027년 1월 1일</time></p>
+      <p><strong>면책 고지:</strong> 본 문서는 2027년 1월 1일 기준 공개 법령·정부 보도자료·표준약관을 바탕으로 작성한 일반 정보 제공 목적의 자료입니다. 실제 여신상품 금리, 차량별 잔존가치율, 중도해지 요율 및 개별 세무 적용은 금융사·렌터카사 상품공시, 계약 약관 및 세무 전문가 검토를 통해 최종 확인하시기 바랍니다.</p>
+    </footer>
+  </div>
+</body>
 </html>
